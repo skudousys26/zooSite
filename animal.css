@@ -1,0 +1,84 @@
+header {
+    background-color: yellow;
+    display: flex;
+    justify-content: space-between; /* 中央だけなら center に変更 */
+    align-items: center;            /* 上下中央に揃える */
+}
+header div {
+    margin: 20px;
+    background-color: green;
+}
+ul{
+    display: flex;
+    text-align: center;
+    gap: 20px;
+    list-style: none;
+}
+.animal-box{
+    display: flex;
+    flex-direction: column;
+}
+li{
+    background-color: aqua;
+}
+
+main{
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#profile{
+    background-color: cornflowerblue;
+}
+#featured{
+    background-color: rgb(100, 237, 141);
+}
+#bio{
+    background-color: rgb(237, 100, 141);
+}
+#trivia{
+    background-color: rgb(237, 171, 100);
+}
+.array-2{
+    display: flex;
+    flex-direction: row;
+}
+.array{
+    display: flex;
+    flex-direction: column;
+}
+.more{
+    display: flex;
+    flex-direction: column;
+}
+
+#content{
+    flex: 8;
+    background-color: blueviolet;
+}
+#nav{
+    flex: 2;
+    background-color: cadetblue;
+    position: sticky;
+    height: 100vh;
+    top: 0;
+}
+
+
+footer{
+    background-color: aquamarine;
+    text-align: center;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    vertical-align: bottom;
+}
+
