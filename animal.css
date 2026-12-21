@@ -48,10 +48,15 @@ main{
 .array{
     display: flex;
     flex-direction: column;
+    flex: 2;
+}
+.array li{
+    text-align: right;
 }
 .more{
     display: flex;
     flex-direction: column;
+    flex: 8;
 }
 
 #content{
